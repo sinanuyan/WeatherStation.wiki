@@ -40,5 +40,3 @@
 | Montage | SMD/SMT |
 | Verpackung/Gehäuse | SOIC-8 |
 | Betriebstemperatur | -25.0 °C bis 85.0°C |
-
-Hardware description...
