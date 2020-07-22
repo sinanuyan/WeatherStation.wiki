@@ -1,3 +1,6 @@
+# Power Supply
+# Microcontroller
+# Display
 # Sensors
 
 ## Temperatur
