@@ -74,3 +74,13 @@
 | Montage | SMD/SMT |
 | Verpackung/Gehäuse | LGA-8 |
 | Betriebstemperatur | -40.0 °C bis 85.0°C |
+
+## Luftdruck
+
+## Luftqualität
+
+## Staub
+
+## Licht
+
+## Sound
