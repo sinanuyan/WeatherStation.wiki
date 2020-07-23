@@ -17,26 +17,60 @@
 | Interface  | I2C |
 | Auflösung | 16 bit |
 | Versorgungsspannung | 2.4 V - 5.5 V |
-| Versorgungsstrom | 800 uA |
+| Versorgungsstrom | 800 μA |
 | Montage | SMD/SMT |
 | Verpackung/Gehäuse | DFN-8 |
 | Betriebstemperatur | -40.0 °C bis 125.0 °C |
 
-### HIH6130 (CHF 9.08 - 9.65)
+### TMP117AIYBGR (CHF 6.15)
 
 | Field | Value |
 |---|---| 
-| Herstellernummer | HIHI6130-021-001 / HIHI6130-000-001 |
-| Mouser-Nr. | 785-HIHI6130-021-001 / 785-HIHI6130-000-001 |
-| Messgrössen | Temperatur / Luftfeuchtigkeit |
-| Präzision Temperatur | ± 1.0 °C |
-| Messbereich Temperatur | 5.0 °C bis 50.0 °C |
-| Präzision Luftfeuchtigkeit | ± 4.0 % |
-| Messbereich Luftfeuchtigkeit | 0.0 % bis 100.0 % |
-| Interface  | I2C/SPI |
-| Auflösung | 14 bit |
-| Versorgungsspannung | 2.3 V - 5.5 V |
-| Versorgungsstrom | 650 uA |
+| Herstellernummer | TMP117AIYBGR |
+| Mouser-Nr. | 595-TMP117AIYBGR |
+| Messgrössen | Temperatur |
+| Präzision Temperatur | ± 0.1 °C |
+| Messbereich Temperatur | -20.0 °C bis 50.0 °C |
+| Interface  | I2C |
+| Auflösung | 16 bit |
+| Versorgungsspannung | 1.8 V - 5.5 V |
+| Versorgungsstrom | 3.5-μA, 1-Hz conversion cycle |
 | Montage | SMD/SMT |
-| Verpackung/Gehäuse | SOIC-8 |
-| Betriebstemperatur | -25.0 °C bis 85.0°C |
+| Verpackung/Gehäuse | DSBGA-6 |
+| Betriebstemperatur | -55.0 °C bis 150.0°C |
+
+## Luftfeuchtigkeit
+
+### HDC1080 (CHF 2.74)
+
+| Field | Value |
+|---|---| 
+| Herstellernummer | HDC1080DMBR |
+| Mouser-Nr. | 595-HDC1080DMBR |
+| Messgrössen | Luftfeuchtigkeit / Temperatur |
+| Präzision Luftfeuchtigkeit | ± 0.2 % |
+| Messbereich Luftfeuchtigkeit | 0.0 % bis 100.0 % |
+| Interface  | I2C |
+| Auflösung | 14 bit |
+| Versorgungsspannung | 2.7 V - 5.5 V |
+| Versorgungsstrom | 1.3 μA |
+| Montage | SMD/SMT |
+| Verpackung/Gehäuse | WSON-6 |
+| Betriebstemperatur | -40.0 °C bis 125.0°C |
+
+### BME280 (CHF 3.65)
+
+| Field | Value |
+|---|---| 
+| Herstellernummer | BME280 |
+| Mouser-Nr. | 262-BME280 |
+| Messgrössen | Luftfeuchtigkeit / Temperatur |
+| Präzision Luftfeuchtigkeit | ± 0.3 % |
+| Messbereich Luftfeuchtigkeit | 0.0 % bis 100.0 % |
+| Interface  | I2C / SPI |
+| Auflösung | 14 bit |
+| Versorgungsspannung | 1.7 V - 3.6 V |
+| Versorgungsstrom | 500 nA |
+| Montage | SMD/SMT |
+| Verpackung/Gehäuse | LGA-8 |
+| Betriebstemperatur | -40.0 °C bis 85.0°C |
