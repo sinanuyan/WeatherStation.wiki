@@ -2,6 +2,10 @@
 # Microcontroller
 # Display
 # Konnektivität
+## Bluetooth
+## WiFi
+## LoRa
+## RFID
 # Sensors
 
 ## Temperatur
@@ -145,3 +149,4 @@
 ## Licht
 
 ## Sound
+## Beschleunigung
