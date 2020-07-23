@@ -51,6 +51,8 @@
 | Messgrössen | Luftfeuchtigkeit / Temperatur |
 | Präzision Luftfeuchtigkeit | ± 0.2 % |
 | Messbereich Luftfeuchtigkeit | 0.0 % bis 100.0 % |
+| Präzision Temperatur| ± 0.2 °C |
+| Messbereich Temperatur | 5.0 °C bis 60.0 °C |
 | Interface  | I2C |
 | Auflösung | 14 bit |
 | Versorgungsspannung | 2.7 V - 5.5 V |
@@ -65,9 +67,13 @@
 |---|---| 
 | Herstellernummer | BME280 |
 | Mouser-Nr. | 262-BME280 |
-| Messgrössen | Luftfeuchtigkeit / Temperatur |
+| Messgrössen | Luftfeuchtigkeit / Temperatur / Druck |
 | Präzision Luftfeuchtigkeit | ± 0.3 % |
 | Messbereich Luftfeuchtigkeit | 0.0 % bis 100.0 % |
+| Präzision Temperatur| ± 1.0 °C |
+| Messbereich Temperatur | 0.0 °C bis 65.0 °C |
+| Präzision Druck | ± 1.0 hPa |
+| Messbereich Druck | 300.0 hPa bis 1100.0 hPa |
 | Interface  | I2C / SPI |
 | Auflösung | 14 bit |
 | Versorgungsspannung | 1.7 V - 3.6 V |
