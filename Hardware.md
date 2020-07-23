@@ -120,6 +120,24 @@
 | Verpackung/Gehäuse | LGA-8 |
 | Betriebstemperatur | -40.0 °C bis 105.0°C |
 
+### MPL3115A2 (CHF 4.76)
+
+| Field | Value |
+|---|---| 
+| Herstellernummer | MPL3115A2 |
+| Mouser-Nr. | 841-MPL3115A2 |
+| Messgrössen | Luftdruck |
+| Präzision Luftdruck | ± 0.4 kPa |
+| Messbereich Luftdruck | 20.0 kPa to 110.0 kPa |
+| Art des Drucks | Absolut |
+| Interface  | SPI |
+| Auflösung | 10 bit |
+| Versorgungsspannung | 1.95 V - 3.6 V |
+| Versorgungsstrom | 2 μA |
+| Montage | SMD/SMT |
+| Verpackung/Gehäuse | LGA-8 |
+| Betriebstemperatur | -40.0 °C bis 85.0°C |
+
 ## Luftqualität
 
 ## Staub
