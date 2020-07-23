@@ -84,6 +84,42 @@
 
 ## Luftdruck
 
+### LPS22HB (CHF 2.58)
+
+| Field | Value |
+|---|---| 
+| Herstellernummer | LPS22HBTR |
+| Mouser-Nr. | 511-LPS22HBTR |
+| Messgrössen | Luftdruck |
+| Präzision Luftdruck | ± 0.1 hPa |
+| Messbereich Luftdruck | 260.0 hPa bis 1260.0 hPa |
+| Art des Drucks | Absolut |
+| Interface  | I2C / SPI |
+| Auflösung | 24 bit |
+| Versorgungsspannung | 1.7 V - 3.6 V |
+| Versorgungsstrom | 15 μA |
+| Montage | SMD/SMT |
+| Verpackung/Gehäuse | HLGA-10 |
+| Betriebstemperatur | -40.0 °C bis 85.0°C |
+
+### MPL115A1 (CHF 5.50)
+
+| Field | Value |
+|---|---| 
+| Herstellernummer | MPL115A1 |
+| Mouser-Nr. | 841-MPL115A1 |
+| Messgrössen | Luftdruck |
+| Präzision Luftdruck | ± 1.0 kPa |
+| Messbereich Luftdruck | 50.0 kPa to 115.0 kPa |
+| Art des Drucks | Absolut |
+| Interface  | SPI |
+| Auflösung | 10 bit |
+| Versorgungsspannung | 2.375 V - 5.5 V |
+| Versorgungsstrom | 5 μA |
+| Montage | SMD/SMT |
+| Verpackung/Gehäuse | LGA-8 |
+| Betriebstemperatur | -40.0 °C bis 105.0°C |
+
 ## Luftqualität
 
 ## Staub
