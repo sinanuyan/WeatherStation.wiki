@@ -144,9 +144,64 @@
 
 ## Luftqualität
 
+### BME680 (CHF 12.26)
+
+| Field | Value |
+|---|---| 
+| Herstellernummer | BME680 |
+| Mouser-Nr. | 262-BME6801 |
+| Messgrössen | Luftfeuchtigkeit / Temperature / Luftdruck, P/H/T/Gas |
+| Interface  | I2C / SPI |
+| Versorgungsspannung | 1.70 V - 3.6 V |
+| Versorgungsstrom | 0.09 mA bis 12 mA |
+| Montage | SMD/SMT |
+| Verpackung/Gehäuse | LGA-8 |
+| Betriebstemperatur | -40.0 °C bis 85.0°C |
+
+### BME680 (CHF 12.26)
+
+| Field | Value |
+|---|---| 
+| Herstellernummer | CCS811B-JOPR5K |
+| Mouser-Nr. | 985-CCS811B-JOPR5K |
+| Messgrössen | eCo2 / eTVOC |
+| Messbereich eCo2 | 400 ppm up to 29’206 ppm |
+| Messbereich eTVOC | 0 ppb up to 32’768 ppb |
+| Interface  | I2C |
+| Versorgungsspannung | 1.80 V - 3.3 V |
+| Versorgungsstrom | 26 mA |
+| Montage | SMD/SMT |
+| Verpackung/Gehäuse | LGA-10 |
+| Betriebstemperatur | -40.0 °C bis 85.0°C |
+
+### BME680 (CHF 12.26)
+
+| Field | Value |
+|---|---| 
+| Herstellernummer | MICS-6814 |
+| Mouser-Nr. | 523-MICS-6814 |
+| Messgrössen | Carbon Monoxide (CO) (and others) |
+| Messbereich Carbon Monoxide (CO) | 1 ppm - 1000 ppm |
+| Interface  | Analog |
+| Versorgungsspannung | 4.90 V - 5.10 V |
+| Versorgungsstrom | 32 mA |
+| Montage | SMD/SMT |
+| Verpackung/Gehäuse | LGA-10 |
+| Betriebstemperatur | -30.0 °C bis 85.0°C |
+
+### SGP30
+
+TODO
+
 ## Staub
+
+### GP2Y1010AU
 
 ## Licht
 
+### LTR329ALS
+
 ## Sound
+
+
 ## Beschleunigung
