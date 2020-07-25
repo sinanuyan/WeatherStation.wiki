@@ -7,6 +7,17 @@
 * Digi-Key Preis: 2.85 CHF
 * Mouser Preis: 2.85 CHF
 
+| Schnittstelle| Anzahl|
+|---|---| 
+| GPIO | 34 |
+| 12-Bit SAR ADC | 18 |
+| 8-Bit DAC | 2 |
+| SPI | 4 |
+| I2S | 2 |
+| I2C | 2 |
+| UART | 3 |
+| CAN 2.0 | 1 |
+
 # Display
 # Konnektivität
 ## Bluetooth
