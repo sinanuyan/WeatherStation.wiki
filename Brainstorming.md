@@ -25,6 +25,11 @@
 | Digi-Key Nummer| 497-18541-ND |
 | Digi-Key Preis | 12.25 CHF|
 
+## Comparison Matrix
+
+| Controller | Betriebsspannung | Stromverbrauch (sleep) | Max. Speed | Flash | WiFi | Bluetooth | I2C | SPI | ADC | DAC | Footprint | Preis |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| ESP32-D0WD||||||||||||
 # Display
 # Konnektivität
 ## Bluetooth
