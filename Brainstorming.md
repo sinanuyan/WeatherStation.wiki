@@ -29,9 +29,9 @@
 
 | Controller | Betriebsspannung | Stromverbrauch (sleep) | Max. Speed | Flash | WiFi | Bluetooth | I2C | SPI | ADC | DAC | Footprint | Preis |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
-| ESP32-D0WD|||||||||||2.85|
-| ESP32-D0WD-V3|||||||||||1.48|
-|STM32F405RGT6W|||||||||||12.25|
+| ESP32-D0WD|||||||||||QFN|2.85|
+| ESP32-D0WD-V3|||||||||||QFN|1.48|
+|STM32F405RGT6W|||||||||||LQF|12.25|
 # Display
 # Konnektivität
 ## Bluetooth
