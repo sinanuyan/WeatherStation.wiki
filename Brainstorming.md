@@ -1,15 +1,19 @@
 # Power Supply
 # Microcontroller
 ## Espressif ESP32
-* Herstellernummer: ESP32-D0WD
-* Digi-Key Nummer: 1904-1003-1-ND
-* Mouser Nummer: 356-ESP32-D0WD
-* Digi-Key Preis: 2.85 CHF
-* Mouser Preis: 2.85 CHF
+| Field | Value |
+|---|---| 
+|Herstellernummer| ESP32-D0WD|
+|Digi-Key Nummer| 1904-1003-1-ND|
+|Mouser Nummer| 356-ESP32-D0WD|
+|Digi-Key Preis| 2.85 CHF|
+|Mouser Preis| 2.85 CHF|
 
-* Herstellernummer: ESP32-D0WD
-* Mouser Nummer: 356-ESP32-D0WD-V3
-* Mouser Preis: 1.48 CHF
+| Field | Value |
+|---|---| 
+| Herstellernummer| ESP32-D0WD|
+| Mouser Nummer| 356-ESP32-D0WD-V3|
+| Mouser Preis| 1.48 CHF|
 
 # Display
 # Konnektivität
