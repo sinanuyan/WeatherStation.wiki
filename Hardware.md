@@ -1,5 +1,12 @@
 # Power Supply
 # Microcontroller
+## ESP32
+* Herstellernummer: ESP32-D0WD
+* Digi-Key Nummer: 1904-1003-1-ND
+* Mouser Nummer: 356-ESP32-D0WD
+* Digi-Key Preis: 2.85 CHF
+* Mouser Preis: 2.85 CHF
+
 # Display
 # Konnektivität
 ## Bluetooth
