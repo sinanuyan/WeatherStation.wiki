@@ -31,7 +31,7 @@
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | ESP32-D0WD|||||||||||QFN|2.85|
 | ESP32-D0WD-V3|||||||||||QFN|1.48|
-|STM32F405RGT6W|||||||||||LQFP|12.25|
+|STM32F405RGT6W|3.3 V||168 MHz|1 MB|||||||64-LQFP|12.25 CHF|
 # Display
 # Konnektivität
 ## Bluetooth
