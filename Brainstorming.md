@@ -1,6 +1,7 @@
 # Power Supply
 # Microcontroller
 ## Espressif ESP32
+### ESP32-D0WD
 | Field | Value |
 |---|---| 
 |Herstellernummer| ESP32-D0WD|
@@ -9,11 +10,20 @@
 |Digi-Key Preis| 2.85 CHF|
 |Mouser Preis| 2.85 CHF|
 
+### ESP32-D0WD-V3
 | Field | Value |
 |---|---| 
-| Herstellernummer| ESP32-D0WD|
+| Herstellernummer| ESP32-D0WD-V3 |
 | Mouser Nummer| 356-ESP32-D0WD-V3|
 | Mouser Preis| 1.48 CHF|
+
+## STMicroelectronics STM32
+### STM32F405RG
+| Field | Value |
+|---|---| 
+| Herstellernummer| STM32F405RGT6W |
+| Digi-Key Nummer| 497-18541-ND |
+| Digi-Key Preis | 12.25 CHF|
 
 # Display
 # Konnektivität
