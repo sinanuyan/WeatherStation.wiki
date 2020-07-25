@@ -228,5 +228,6 @@ TODO
 
 ## Sound
 
-
 ## Beschleunigung
+
+# Gehäuse
