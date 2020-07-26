@@ -1,4 +1,8 @@
 # Power Supply
+
+* USB-C ( 🥇 )
+* Akku
+
 # Microcontroller
 ## Espressif ESP32
 ### ESP32-D0WD
