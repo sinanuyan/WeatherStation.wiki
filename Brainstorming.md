@@ -1,6 +1,6 @@
 # Power Supply
 
-* USB-C ( 🥇 )
+* USB-C
 * Akku
 
 # Microcontroller
