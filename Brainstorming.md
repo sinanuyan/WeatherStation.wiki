@@ -30,7 +30,7 @@
 | Controller | Betriebsspannung | Stromverbrauch (sleep) | Max. Speed | Flash | WiFi | Bluetooth | I2C | SPI | ADC | DAC | Footprint | Preis |
 |---|---|---|---|---|---|---|---|---|---|---|---|---|
 | ESP32-D0WD|||||||||||QFN|2.85|
-| ESP32-D0WD-V3|||||||||||QFN|1.48|
+| ESP32-D0WD-V3|2.3 - 3.6 V||160 or 240 MHz|448 KB ROM / 520 KB SRAM|x|x|2|4|12-bit SAR ADC up to 18 channels|2 x 8 Bit|QFN|1.48|
 |STM32F405RGT6W|1.8 - 3.3 V||168 MHz|1 MB|||||||64-LQFP|12.25 CHF|
 # Display
 # Konnektivität
