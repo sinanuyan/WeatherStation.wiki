@@ -40,6 +40,7 @@ https://www.st.com/en/microcontrollers-microprocessors/stm32-wireless-mcus.html#
 | ESP32-D0WD-V3|2.3 - 3.6 V||160 or 240 MHz|448 KB ROM / 520 KB SRAM|x|x|2|4|12-bit SAR ADC up to 18 channels|2 x 8 Bit|QFN|1.48|
 |STM32F405RGT6W|1.8 - 3.3 V||168 MHz|1 MB|||||||64-LQFP|12.25 CHF|
 # Display
+250x122, 2.13inch E-Ink raw display panel
 # Konnektivität
 ## Bluetooth
 ## WiFi
