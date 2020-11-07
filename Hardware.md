@@ -1,7 +1,7 @@
 Hardware Dokumentation
 
 ## Power Supply
-* Micro USB --> z.B für Debug
+* Micro USB --> für Debug und Akku laden
 * 1S1P LiPo 1000 mAh bis 1500 mAh
 
 ## MCU
