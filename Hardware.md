@@ -3,6 +3,7 @@ Hardware Dokumentation
 ## Power Supply
 * Micro USB --> für Debug und Akku laden
 * 1S1P LiPo 1000 mAh bis 1500 mAh
+* BQ2409x (Laden von 1-Zellen LiPo, max. 1A)
 
 ## MCU
 ESP32-D0WD-V3
