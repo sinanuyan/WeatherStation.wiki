@@ -2,7 +2,7 @@ Hardware Dokumentation
 
 ## Power Supply
 * Micro USB --> für Debug und Akku laden
-* 1S1P LiPo 1000 mAh bis 1500 mAh
+* 1S1P LiPo 1000 mAh bis 1500 mAh (https://mikroshop.ch/Home.html?gruppe=10&artikel=1587)
 * BQ2409x (Laden von 1-Zellen LiPo, max. 1A)
 
 ## MCU
