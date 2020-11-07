@@ -1,5 +1,9 @@
 Hardware Dokumentation
 
+## Power Supply
+* Micro USB --> z.B für Debug
+* 1S1P LiPo 1000 mAh bis 1500 mAh
+
 ## MCU
 ESP32-D0WD-V3
 
