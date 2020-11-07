@@ -14,6 +14,8 @@ Waveshare 250x122, 2.13inch E-Ink raw display panel
 ## Status LED
 APTF1616LSEEZGKQBKC
 
+## User Button
+
 ## Sensoren
 * SHT31-ARP-B
 * LTR-329ALS-01
