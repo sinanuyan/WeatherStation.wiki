@@ -16,6 +16,8 @@ APTF1616LSEEZGKQBKC
 
 ## User Button
 
+## Buzzer
+
 ## Sensoren
 * SHT31-ARP-B
 * LTR-329ALS-01
